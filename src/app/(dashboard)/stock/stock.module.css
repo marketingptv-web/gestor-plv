@@ -1,0 +1,116 @@
+.page {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  margin-bottom: var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-extrabold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-base);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.statContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-1) 0;
+  font-weight: var(--font-medium);
+}
+
+.statValue {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-extrabold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background-color: var(--ptv-turquoise-light);
+  color: var(--ptv-turquoise);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filters {
+  margin-bottom: var(--space-6);
+  max-width: 500px;
+}
+
+.stockValue {
+  font-weight: var(--font-bold);
+  font-size: var(--text-base);
+}
+
+.stockLow {
+  color: var(--color-error);
+}
+
+.reservedValue {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.actionButtons {
+  display: flex;
+  gap: var(--space-2);
+  justify-content: flex-end;
+}
+
+.btnIn {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+.btnIn:hover {
+  background-color: var(--color-success);
+  color: white;
+}
+
+.btnOut {
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+.btnOut:hover {
+  background-color: var(--color-error);
+  color: white;
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+}
